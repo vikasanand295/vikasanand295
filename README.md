@@ -1,4 +1,4 @@
-### 01 / Currently Exploring
+### Currently Exploring
 -Vikas Anand C A 
 ```yaml
 interests:
@@ -11,13 +11,13 @@ status: "Learning, building, evolving..."
 ```
 
 ---
-### 02 /Me
+### Me
 
 - Undergraduate student pursuing Artificial Intelligence & Machine Learning.
 - Exploring AI, Machine Learning, Deep Learning and Generative AI.
 - Learning through experimentation and hands-on projects.
 
-### 03 / Contribution Activity
+### Contribution Activity
 
 <p align="center">
   <i>Every commit tells a part of the story.</i>
@@ -47,7 +47,7 @@ status: "Learning, building, evolving..."
   <code>Still figuring things out...</code>
 </p>
 
-### 05 / Tech Stack
+### Tech Stack
 
 `Python` `C` `C++` `Java` `SQL` `HTML` `CSS`
 
