@@ -1,5 +1,6 @@
+-Vikas Anand C A
 ### Currently Exploring
--Vikas Anand C A 
+ 
 ```yaml
 interests:
   - Artificial Intelligence
