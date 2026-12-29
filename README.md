@@ -1,19 +1,5 @@
-### 01 / About Me
-
-- 🎓 Undergraduate student pursuing Artificial Intelligence & Machine Learning.
-- 🧠 Exploring AI, Machine Learning, Deep Learning and Generative AI.
-- 💻 Learning through experimentation and hands-on projects.
-- 🪐 Fascinated by AI and its applications in space exploration.
-- 🌱 Always learning something new.
-
-### 02 / Tech Stack
-
-`Python` `C` `C++` `Java` `SQL` `HTML` `CSS`
-
-`Flask` `Streamlit` `MySQL` `Git`
-
-### 03 / Currently Exploring
-
+### 01 / Currently Exploring
+-Vikas Anand C A 
 ```yaml
 interests:
   - Artificial Intelligence
@@ -25,8 +11,13 @@ status: "Learning, building, evolving..."
 ```
 
 ---
+### 02 /Me
 
-### 04 / Contribution Activity
+- Undergraduate student pursuing Artificial Intelligence & Machine Learning.
+- Exploring AI, Machine Learning, Deep Learning and Generative AI.
+- Learning through experimentation and hands-on projects.
+
+### 03 / Contribution Activity
 
 <p align="center">
   <i>Every commit tells a part of the story.</i>
@@ -55,3 +46,10 @@ status: "Learning, building, evolving..."
 <p align="center">
   <code>Still figuring things out...</code>
 </p>
+
+### 05 / Tech Stack
+
+`Python` `C` `C++` `Java` `SQL` `HTML` `CSS`
+
+`Flask` `Streamlit` `MySQL` `Git`
+
