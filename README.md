@@ -32,21 +32,6 @@ status: "Learning, building, evolving..."
   </picture>
 </p>
 
-<!-- Normal Contribution Calendar -->
-<p align="center">
-  <img src="https://ghchart.rshah.org/vikasanand295" alt="vikasanand295's GitHub Contribution Chart" width="100%" />
-</p>
-
----
-
-<p align="center">
-  <i>Somewhere between curiosity and creation.</i>
-</p>
-
-<p align="center">
-  <code>Still figuring things out...</code>
-</p>
-
 ### Tech Stack
 
 `Python` `C` `C++` `Java` `SQL` `HTML` `CSS`
