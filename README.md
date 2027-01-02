@@ -1,11 +1,11 @@
--Vikas Anand C A
+-Vikas Anand C A 5th sem AIML 
 ### Currently Exploring
  
 ```yaml
 interests:
   - Artificial Intelligence
   - Machine Learning
-  - Generative AI
+  - Gen AI
   - Space Technology
 
 status: "Learning, building, evolving..."
